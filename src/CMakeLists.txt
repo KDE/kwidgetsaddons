@@ -142,6 +142,8 @@ target_sources(KF6WidgetsAddons PRIVATE
     kpixmapsequenceoverlaypainter.h
     kpixmapsequencewidget.cpp
     kpixmapsequencewidget.h
+    kplaceholdermessagewidget.cpp
+    kplaceholdermessagewidget.h
     kpopupframe.cpp
     kpopupframe.h
     kratingpainter.cpp
@@ -326,6 +328,7 @@ ecm_generate_headers(KWidgetsAddons_CamelCase_HEADERS
   KTwoFingerTap
   KTwoFingerSwipe
   KJobWidgets
+  KPlaceholderMessageWidget
   REQUIRED_HEADERS KWidgetsAddons_HEADERS
 )
 

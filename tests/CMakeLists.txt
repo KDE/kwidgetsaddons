@@ -52,6 +52,7 @@ kwidgetsaddons_executable_tests(
   ktwofingertap_test
   ktwofingerswipe_test
   klineediturldropeventfilter_test
+  kplaceholdermessagewidgetmanualtest
 )
 
 add_executable(kdatetabletest kdatetabletest.cpp ../src/kdatetable.cpp ../src/kdaterangecontrol.cpp ../src/highcontrasthelper.cpp)

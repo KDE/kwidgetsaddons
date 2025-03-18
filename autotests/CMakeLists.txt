@@ -21,6 +21,7 @@ ecm_add_tests(
   ktimecomboboxtest.cpp
   ktooltipwidgettest.cpp
   kmessagewidgetautotest.cpp
+  kplaceholdermessagewidgetautotest.cpp
   kpagedialogautotest.cpp
   kpassworddialogautotest.cpp
   kpasswordlineedittest.cpp
