@@ -214,6 +214,11 @@ QString KTitleWidget::text() const
     return d->textLabel->text();
 }
 
+Qt::TextFormat KTitleWidget::textFormat() const
+{
+    return d->textLabel->textFormat();
+}
+
 QString KTitleWidget::comment() const
 {
     return d->commentLabel->text();
@@ -286,6 +291,12 @@ void KTitleWidget::setText(const QString &text, MessageType type)
 {
     setIcon(type);
     setText(text);
+}
+
+void KTitleWidget::setTextFormat(Qt::TextFormat format)
+{
+    d->textLabel->setTextFormat(format);
+    d->commentLabel->setTextFormat(format);
 }
 
 void KTitleWidget::setComment(const QString &comment, MessageType type)

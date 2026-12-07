@@ -138,6 +138,13 @@ public:
     QString text() const;
 
     /*!
+     * Returns the text format
+     *
+     * \since 6.34
+     */
+    Qt::TextFormat textFormat() const;
+
+    /*!
      * Returns the text displayed in the comment below the title, if any
      * \sa setComment()
      */
@@ -211,6 +218,15 @@ public Q_SLOTS:
      * \sa text()
      */
     void setText(const QString &text, MessageType type);
+
+    /*!
+     * Set the text format.
+     *
+     * \a format the text format
+     *
+     * \since 6.34
+     */
+    void setTextFormat(Qt::TextFormat format);
 
     /*!
      * \a comment Text displayed beneath the main title as a comment.
