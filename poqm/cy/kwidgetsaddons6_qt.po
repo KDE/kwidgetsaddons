@@ -2165,14 +2165,26 @@ msgctxt "KEditListWidget|@action:button"
 msgid "Move &Down"
 msgstr "Symu&d i lawr"
 
-#: kfontchooser.cpp:160
+#: kfontchooser.cpp:164
 #, fuzzy
 #| msgid "Requested Font"
 msgctxt "KFontChooser|@title:group"
 msgid "Requested Font"
 msgstr "Wynebfath a Ddymunwyd"
 
-#: kfontchooser.cpp:208
+#: kfontchooser.cpp:194
+#, fuzzy
+#| msgid "Find"
+msgctxt "KFontChooser|@action filter font family"
+msgid "Find"
+msgstr "Canfod"
+
+#: kfontchooser.cpp:217
+msgctxt "KFontChooser|"
+msgid "No font matching the search"
+msgstr ""
+
+#: kfontchooser.cpp:244
 #, fuzzy
 #| msgctxt "normal severity"
 #| msgid "Normal"
@@ -2180,14 +2192,14 @@ msgctxt "KFontChooser|@item font"
 msgid "Normal"
 msgstr "Arferol"
 
-#: kfontchooser.cpp:209 kfontchooser.cpp:469
+#: kfontchooser.cpp:245 kfontchooser.cpp:505
 #, fuzzy
 #| msgid "Italic"
 msgctxt "KFontChooser|@item font"
 msgid "Italic"
 msgstr "Italig"
 
-#: kfontchooser.cpp:210 kfontchooser.cpp:470
+#: kfontchooser.cpp:246 kfontchooser.cpp:506
 #, fuzzy
 #| msgctxt "font style"
 #| msgid "Oblique"
@@ -2195,14 +2207,14 @@ msgctxt "KFontChooser|@item font"
 msgid "Oblique"
 msgstr "Lletraws"
 
-#: kfontchooser.cpp:211
+#: kfontchooser.cpp:247
 #, fuzzy
 #| msgid "Bold"
 msgctxt "KFontChooser|@item font"
 msgid "Bold"
 msgstr "Trwm"
 
-#: kfontchooser.cpp:212
+#: kfontchooser.cpp:248
 #, fuzzy
 #| msgctxt "font style"
 #| msgid "Book Oblique"
@@ -2210,14 +2222,14 @@ msgctxt "KFontChooser|@item font"
 msgid "Bold Condensed Oblique"
 msgstr "Llyfr Lletraws"
 
-#: kfontchooser.cpp:266
+#: kfontchooser.cpp:302
 #, fuzzy
 #| msgid "The Quick Brown Fox Jumps Over The Lazy Dog"
 msgctxt "KFontChooser|"
 msgid "The Quick Brown Fox Jumps Over The Lazy Dog"
 msgstr "Duw a'm gwaredo, ni allaf ddianc rhag hon"
 
-#: kfontchooser.cpp:454
+#: kfontchooser.cpp:490
 #, fuzzy, qt-format
 #| msgid "%1%"
 msgctxt "KFontChooser|@item Font style"
@@ -2275,35 +2287,41 @@ msgctxt "KFontChooserWidget|"
 msgid "Font:"
 msgstr "Wynebfath:"
 
-#: kfontchooserwidget.ui:91
+#: kfontchooserwidget.ui:82
+#, fuzzy
+msgctxt "KFontChooserWidget|"
+msgid "Search…"
+msgstr "C&hwilio"
+
+#: kfontchooserwidget.ui:101
 #, fuzzy
 #| msgid "Font style"
 msgctxt "KFontChooserWidget|"
 msgid "Font style"
 msgstr "Ardull wynebfath"
 
-#: kfontchooserwidget.ui:98
+#: kfontchooserwidget.ui:108
 #, fuzzy
 #| msgid "Font style:"
 msgctxt "KFontChooserWidget|"
 msgid "Font style:"
 msgstr "Ardull wynebfath:"
 
-#: kfontchooserwidget.ui:116
+#: kfontchooserwidget.ui:126
 #, fuzzy
 #| msgid "Size"
 msgctxt "KFontChooserWidget|"
 msgid "Size"
 msgstr "Maint"
 
-#: kfontchooserwidget.ui:123
+#: kfontchooserwidget.ui:133
 #, fuzzy
 #| msgid "Size:"
 msgctxt "KFontChooserWidget|"
 msgid "Size:"
 msgstr "Maint:"
 
-#: kfontchooserwidget.ui:132
+#: kfontchooserwidget.ui:142
 #, fuzzy
 #| msgid "Relative"
 msgctxt "KFontChooserWidget|"
@@ -7547,9 +7565,6 @@ msgstr ""
 
 #~ msgid "Paste"
 #~ msgstr "Gludo"
-
-#~ msgid "Find"
-#~ msgstr "Canfod"
 
 #~ msgid "Cut"
 #~ msgstr "Torri"

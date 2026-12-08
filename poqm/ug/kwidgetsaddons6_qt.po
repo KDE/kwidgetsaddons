@@ -1631,42 +1631,54 @@ msgctxt "KEditListWidget|@action:button"
 msgid "Move &Down"
 msgstr "تۆۋەنگە(&D)"
 
-#: kfontchooser.cpp:160
+#: kfontchooser.cpp:164
 msgctxt "KFontChooser|@title:group"
 msgid "Requested Font"
 msgstr "ئىشلىتىدىغان خەت نۇسخىلىرى"
 
-#: kfontchooser.cpp:208
+#: kfontchooser.cpp:194
+#, fuzzy
+#| msgid "Find"
+msgctxt "KFontChooser|@action filter font family"
+msgid "Find"
+msgstr "ئىزدە"
+
+#: kfontchooser.cpp:217
+msgctxt "KFontChooser|"
+msgid "No font matching the search"
+msgstr ""
+
+#: kfontchooser.cpp:244
 msgctxt "KFontChooser|@item font"
 msgid "Normal"
 msgstr "ئادەتتىكى"
 
-#: kfontchooser.cpp:209 kfontchooser.cpp:469
+#: kfontchooser.cpp:245 kfontchooser.cpp:505
 msgctxt "KFontChooser|@item font"
 msgid "Italic"
 msgstr "يانتۇ"
 
-#: kfontchooser.cpp:210 kfontchooser.cpp:470
+#: kfontchooser.cpp:246 kfontchooser.cpp:506
 msgctxt "KFontChooser|@item font"
 msgid "Oblique"
 msgstr "قىيپاش"
 
-#: kfontchooser.cpp:211
+#: kfontchooser.cpp:247
 msgctxt "KFontChooser|@item font"
 msgid "Bold"
 msgstr "توم"
 
-#: kfontchooser.cpp:212
+#: kfontchooser.cpp:248
 msgctxt "KFontChooser|@item font"
 msgid "Bold Condensed Oblique"
 msgstr "توم زىلۋا يانتۇ"
 
-#: kfontchooser.cpp:266
+#: kfontchooser.cpp:302
 msgctxt "KFontChooser|"
 msgid "The Quick Brown Fox Jumps Over The Lazy Dog"
 msgstr "The Quick Brown Fox Jumps Over The Lazy Dog"
 
-#: kfontchooser.cpp:454
+#: kfontchooser.cpp:490
 #, qt-format
 msgctxt "KFontChooser|@item Font style"
 msgid "%1"
@@ -1711,27 +1723,35 @@ msgctxt "KFontChooserWidget|"
 msgid "Font:"
 msgstr "خەت نۇسخا:"
 
-#: kfontchooserwidget.ui:91
+#: kfontchooserwidget.ui:82
+#, fuzzy
+#| msgctxt "KPageView|@info:placeholder"
+#| msgid "Search…"
+msgctxt "KFontChooserWidget|"
+msgid "Search…"
+msgstr "ئىزدە…"
+
+#: kfontchooserwidget.ui:101
 msgctxt "KFontChooserWidget|"
 msgid "Font style"
 msgstr "خەت نۇسخا ئۇسلۇبى"
 
-#: kfontchooserwidget.ui:98
+#: kfontchooserwidget.ui:108
 msgctxt "KFontChooserWidget|"
 msgid "Font style:"
 msgstr "خەت ئۇسلۇبى:"
 
-#: kfontchooserwidget.ui:116
+#: kfontchooserwidget.ui:126
 msgctxt "KFontChooserWidget|"
 msgid "Size"
 msgstr "چوڭلۇقى"
 
-#: kfontchooserwidget.ui:123
+#: kfontchooserwidget.ui:133
 msgctxt "KFontChooserWidget|"
 msgid "Size:"
 msgstr "چوڭلۇقى:"
 
-#: kfontchooserwidget.ui:132
+#: kfontchooserwidget.ui:142
 msgctxt "KFontChooserWidget|"
 msgid "Relative"
 msgstr "نىسپىي"
@@ -7213,9 +7233,6 @@ msgstr "كۆزنەكنى پۈتۈن ئېكراندا كۆرسەت"
 
 #~ msgid "Paste"
 #~ msgstr "چاپلا"
-
-#~ msgid "Find"
-#~ msgstr "ئىزدە"
 
 #~ msgid "Cut"
 #~ msgstr "كەس"

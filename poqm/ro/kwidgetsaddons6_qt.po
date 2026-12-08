@@ -2042,42 +2042,54 @@ msgctxt "KEditListWidget|@action:button"
 msgid "Move &Down"
 msgstr "Mută mai j&os"
 
-#: kfontchooser.cpp:160
+#: kfontchooser.cpp:164
 msgctxt "KFontChooser|@title:group"
 msgid "Requested Font"
 msgstr "Fontul cerut"
 
-#: kfontchooser.cpp:208
+#: kfontchooser.cpp:194
+#, fuzzy
+#| msgid "Find"
+msgctxt "KFontChooser|@action filter font family"
+msgid "Find"
+msgstr "Caută"
+
+#: kfontchooser.cpp:217
+msgctxt "KFontChooser|"
+msgid "No font matching the search"
+msgstr ""
+
+#: kfontchooser.cpp:244
 msgctxt "KFontChooser|@item font"
 msgid "Normal"
 msgstr "Normal"
 
-#: kfontchooser.cpp:209 kfontchooser.cpp:469
+#: kfontchooser.cpp:245 kfontchooser.cpp:505
 msgctxt "KFontChooser|@item font"
 msgid "Italic"
 msgstr "Cursiv"
 
-#: kfontchooser.cpp:210 kfontchooser.cpp:470
+#: kfontchooser.cpp:246 kfontchooser.cpp:506
 msgctxt "KFontChooser|@item font"
 msgid "Oblique"
 msgstr "Oblic"
 
-#: kfontchooser.cpp:211
+#: kfontchooser.cpp:247
 msgctxt "KFontChooser|@item font"
 msgid "Bold"
 msgstr "Aldin"
 
-#: kfontchooser.cpp:212
+#: kfontchooser.cpp:248
 msgctxt "KFontChooser|@item font"
 msgid "Bold Condensed Oblique"
 msgstr ""
 
-#: kfontchooser.cpp:266
+#: kfontchooser.cpp:302
 msgctxt "KFontChooser|"
 msgid "The Quick Brown Fox Jumps Over The Lazy Dog"
 msgstr "ăĂâÂîÎșȘțȚ - Mica vulpiță șireată sare peste câinele leneș"
 
-#: kfontchooser.cpp:454
+#: kfontchooser.cpp:490
 #, qt-format
 msgctxt "KFontChooser|@item Font style"
 msgid "%1"
@@ -2135,7 +2147,14 @@ msgctxt "KFontChooserWidget|"
 msgid "Font:"
 msgstr "Font:"
 
-#: kfontchooserwidget.ui:91
+#: kfontchooserwidget.ui:82
+#, fuzzy
+#| msgid "Search:"
+msgctxt "KFontChooserWidget|"
+msgid "Search…"
+msgstr "Caută:"
+
+#: kfontchooserwidget.ui:101
 #, fuzzy
 #| msgctxt "KFontChooser|@option:check"
 #| msgid "Font style"
@@ -2143,7 +2162,7 @@ msgctxt "KFontChooserWidget|"
 msgid "Font style"
 msgstr "Stil fonturi"
 
-#: kfontchooserwidget.ui:98
+#: kfontchooserwidget.ui:108
 #, fuzzy
 #| msgctxt "KFontChooser|@label"
 #| msgid "Font style:"
@@ -2151,7 +2170,7 @@ msgctxt "KFontChooserWidget|"
 msgid "Font style:"
 msgstr "Stil fonturi:"
 
-#: kfontchooserwidget.ui:116
+#: kfontchooserwidget.ui:126
 #, fuzzy
 #| msgctxt "KFontChooser|@option:check"
 #| msgid "Size"
@@ -2159,7 +2178,7 @@ msgctxt "KFontChooserWidget|"
 msgid "Size"
 msgstr "Dimensiune"
 
-#: kfontchooserwidget.ui:123
+#: kfontchooserwidget.ui:133
 #, fuzzy
 #| msgctxt "KFontChooser|@label:listbox Font size"
 #| msgid "Size:"
@@ -2167,7 +2186,7 @@ msgctxt "KFontChooserWidget|"
 msgid "Size:"
 msgstr "Dimensiune:"
 
-#: kfontchooserwidget.ui:132
+#: kfontchooserwidget.ui:142
 #, fuzzy
 #| msgctxt "KFontChooser|@item font size"
 #| msgid "Relative"
@@ -7844,9 +7863,6 @@ msgstr "Afișează fereastra pe tot ecranul"
 
 #~ msgid "Paste"
 #~ msgstr "Lipește"
-
-#~ msgid "Find"
-#~ msgstr "Caută"
 
 #~ msgid "Cut"
 #~ msgstr "Decupează"
