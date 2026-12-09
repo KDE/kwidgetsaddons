@@ -19,8 +19,8 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2026-07-25 09:54+0200\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-08 11:36+0100\n"
+"Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
@@ -28,7 +28,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Files: kfarch.cpp kfdird.cpp kfind.cpp kfindtop.cpp kfoptions.cpp kfsave.cpp "
 "kftabdlg.cpp kftypes.cpp kfwin.cpp main.cpp mkfdird.cpp mkfind.cpp\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Lokalize 26.04.1\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Qt-Contexts: true\n"
 
@@ -1648,8 +1648,6 @@ msgid "Requested Font"
 msgstr "Gevraagde lettertype"
 
 #: kfontchooser.cpp:194
-#, fuzzy
-#| msgid "Find"
 msgctxt "KFontChooser|@action filter font family"
 msgid "Find"
 msgstr "Zoeken"
@@ -1657,7 +1655,7 @@ msgstr "Zoeken"
 #: kfontchooser.cpp:217
 msgctxt "KFontChooser|"
 msgid "No font matching the search"
-msgstr ""
+msgstr "Geen lettertype die overeenkomen met de zoekopdracht"
 
 #: kfontchooser.cpp:244
 msgctxt "KFontChooser|@item font"
@@ -1736,9 +1734,6 @@ msgid "Font:"
 msgstr "Lettertype:"
 
 #: kfontchooserwidget.ui:82
-#, fuzzy
-#| msgctxt "KPageView|@info:placeholder"
-#| msgid "Search…"
 msgctxt "KFontChooserWidget|"
 msgid "Search…"
 msgstr "Zoeken…"

@@ -11,7 +11,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Qt-Contexts: true\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #. Generic sans serif font presented in font choosers. When selected, the system will choose a real font, mandated by distro settings.
 #: fonthelpers_p.h:22
@@ -1627,17 +1627,14 @@ msgid "Requested Font"
 msgstr "მოთხოვნილი ფონტი"
 
 #: kfontchooser.cpp:194
-#, fuzzy
-#| msgctxt "KStandardGuiItem|"
-#| msgid "&Find"
 msgctxt "KFontChooser|@action filter font family"
 msgid "Find"
-msgstr "&ძებნა"
+msgstr "ძებნა"
 
 #: kfontchooser.cpp:217
 msgctxt "KFontChooser|"
 msgid "No font matching the search"
-msgstr ""
+msgstr "ძებნის შესაბამისი ფონტი აღმოჩენილი არაა"
 
 #: kfontchooser.cpp:244
 msgctxt "KFontChooser|@item font"
@@ -1715,9 +1712,6 @@ msgid "Font:"
 msgstr "ფონტი:"
 
 #: kfontchooserwidget.ui:82
-#, fuzzy
-#| msgctxt "KPageView|@info:placeholder"
-#| msgid "Search…"
 msgctxt "KFontChooserWidget|"
 msgid "Search…"
 msgstr "ძებნა…"

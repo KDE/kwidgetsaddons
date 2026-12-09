@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kwidgetsaddons5_qt\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2026-07-25 12:45+0300\n"
+"PO-Revision-Date: 2026-12-08 13:50+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -1639,17 +1639,14 @@ msgid "Requested Font"
 msgstr "Бажаний шрифт"
 
 #: kfontchooser.cpp:194
-#, fuzzy
-#| msgctxt "KStandardGuiItem|"
-#| msgid "&Find"
 msgctxt "KFontChooser|@action filter font family"
 msgid "Find"
-msgstr "&Пошук"
+msgstr "Шукати"
 
 #: kfontchooser.cpp:217
 msgctxt "KFontChooser|"
 msgid "No font matching the search"
-msgstr ""
+msgstr "Критерію пошуку не задовольняє жоден шрифт"
 
 #: kfontchooser.cpp:244
 msgctxt "KFontChooser|@item font"
@@ -1727,9 +1724,6 @@ msgid "Font:"
 msgstr "Шрифт:"
 
 #: kfontchooserwidget.ui:82
-#, fuzzy
-#| msgctxt "KPageView|@info:placeholder"
-#| msgid "Search…"
 msgctxt "KFontChooserWidget|"
 msgid "Search…"
 msgstr "Шукати…"
