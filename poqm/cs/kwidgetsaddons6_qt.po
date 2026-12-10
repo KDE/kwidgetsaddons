@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2026-08-10 21:43+0200\n"
+"PO-Revision-Date: 2026-12-08 15:03+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -1639,17 +1639,14 @@ msgid "Requested Font"
 msgstr "Požadované písmo"
 
 #: kfontchooser.cpp:194
-#, fuzzy
-#| msgctxt "KStandardGuiItem|"
-#| msgid "&Find"
 msgctxt "KFontChooser|@action filter font family"
 msgid "Find"
-msgstr "Na&jít"
+msgstr "Najít"
 
 #: kfontchooser.cpp:217
 msgctxt "KFontChooser|"
 msgid "No font matching the search"
-msgstr ""
+msgstr "Hledání neodpovídá žádné písmo"
 
 #: kfontchooser.cpp:244
 msgctxt "KFontChooser|@item font"
@@ -1727,9 +1724,6 @@ msgid "Font:"
 msgstr "Písmo:"
 
 #: kfontchooserwidget.ui:82
-#, fuzzy
-#| msgctxt "KPageView|@info:placeholder"
-#| msgid "Search…"
 msgctxt "KFontChooserWidget|"
 msgid "Search…"
 msgstr "Hledat…"
