@@ -2223,7 +2223,7 @@ msgstr "Saglabāt datni ar citu nosaukumu"
 #: kstandardguiitem.cpp:191
 msgctxt "KStandardGuiItem|"
 msgid "&Apply"
-msgstr "&Pielietot"
+msgstr "Li&etot"
 
 #: kstandardguiitem.cpp:193
 msgctxt "KStandardGuiItem|"
