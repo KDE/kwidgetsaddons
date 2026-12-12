@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kwidgetsaddons5_qt\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2026-10-02 11:27+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -1648,17 +1648,14 @@ msgid "Requested Font"
 msgstr "Traženi font"
 
 #: kfontchooser.cpp:194
-#, fuzzy
-#| msgctxt "KStandardGuiItem|"
-#| msgid "&Find"
 msgctxt "KFontChooser|@action filter font family"
 msgid "Find"
-msgstr "&Nađi"
+msgstr "Nađi"
 
 #: kfontchooser.cpp:217
 msgctxt "KFontChooser|"
 msgid "No font matching the search"
-msgstr ""
+msgstr "Nema fonta koji odgovara pretrazi"
 
 #: kfontchooser.cpp:244
 msgctxt "KFontChooser|@item font"
@@ -1739,9 +1736,6 @@ msgid "Font:"
 msgstr "Font:"
 
 #: kfontchooserwidget.ui:82
-#, fuzzy
-#| msgctxt "KPageView|@info:placeholder"
-#| msgid "Search…"
 msgctxt "KFontChooserWidget|"
 msgid "Search…"
 msgstr "Traži…"
@@ -2268,9 +2262,8 @@ msgid ""
 "administrator (root) password in order to make changes which require root "
 "privileges."
 msgstr ""
-"Klikom na <b>Administratorski režim...</b> bićete upitani za "
-"administratorsku (korenu) lozinku, neophodnu za izmene koje zahtevaju korena "
-"ovlašćenja."
+"Klikom na <b>Administratorski režim…</b> bićete upitani za administratorsku "
+"(korenu) lozinku, neophodnu za izmene koje zahtevaju korena ovlašćenja."
 
 #: kstandardguiitem.cpp:214
 msgctxt "KStandardGuiItem|"
