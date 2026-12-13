@@ -1638,8 +1638,6 @@ msgid "Requested Font"
 msgstr "Požadované písmo"
 
 #: kfontchooser.cpp:194
-#, fuzzy
-#| msgid "Find"
 msgctxt "KFontChooser|@action filter font family"
 msgid "Find"
 msgstr "Nájsť"
@@ -1647,7 +1645,7 @@ msgstr "Nájsť"
 #: kfontchooser.cpp:217
 msgctxt "KFontChooser|"
 msgid "No font matching the search"
-msgstr ""
+msgstr "Žiadne písmo nezodpovedá hľadaniu"
 
 #: kfontchooser.cpp:244
 msgctxt "KFontChooser|@item font"
@@ -1727,9 +1725,6 @@ msgid "Font:"
 msgstr "Písmo:"
 
 #: kfontchooserwidget.ui:82
-#, fuzzy
-#| msgctxt "KPageView|@info:placeholder"
-#| msgid "Search…"
 msgctxt "KFontChooserWidget|"
 msgid "Search…"
 msgstr "Hľadať:"

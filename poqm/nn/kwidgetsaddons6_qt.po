@@ -1640,8 +1640,6 @@ msgstr "Ønskt skrift"
 
 #: kfontchooser.cpp:194
 #, fuzzy
-#| msgctxt "KStandardGuiItem|"
-#| msgid "&Find"
 msgctxt "KFontChooser|@action filter font family"
 msgid "Find"
 msgstr "&Finn"
@@ -1730,8 +1728,6 @@ msgstr "Skrift:"
 
 #: kfontchooserwidget.ui:82
 #, fuzzy
-#| msgctxt "KPageView|@info:placeholder"
-#| msgid "Search…"
 msgctxt "KFontChooserWidget|"
 msgid "Search…"
 msgstr "Søk …"

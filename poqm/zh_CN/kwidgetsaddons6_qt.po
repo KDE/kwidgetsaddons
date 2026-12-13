@@ -1629,17 +1629,14 @@ msgid "Requested Font"
 msgstr "请求的字体"
 
 #: kfontchooser.cpp:194
-#, fuzzy
-#| msgctxt "KStandardGuiItem|"
-#| msgid "&Find"
 msgctxt "KFontChooser|@action filter font family"
 msgid "Find"
-msgstr "查找(&F)"
+msgstr "查找"
 
 #: kfontchooser.cpp:217
 msgctxt "KFontChooser|"
 msgid "No font matching the search"
-msgstr ""
+msgstr "没有匹配此搜索条件的字体"
 
 #: kfontchooser.cpp:244
 msgctxt "KFontChooser|@item font"
@@ -1715,9 +1712,6 @@ msgid "Font:"
 msgstr "字体："
 
 #: kfontchooserwidget.ui:82
-#, fuzzy
-#| msgctxt "KPageView|@info:placeholder"
-#| msgid "Search…"
 msgctxt "KFontChooserWidget|"
 msgid "Search…"
 msgstr "搜索…"

@@ -1634,17 +1634,14 @@ msgid "Requested Font"
 msgstr "Söralgan şrift"
 
 #: kfontchooser.cpp:194
-#, fuzzy
-#| msgctxt "KStandardGuiItem|"
-#| msgid "&Find"
 msgctxt "KFontChooser|@action filter font family"
 msgid "Find"
-msgstr "&Topiş"
+msgstr "Topiş"
 
 #: kfontchooser.cpp:217
 msgctxt "KFontChooser|"
 msgid "No font matching the search"
-msgstr ""
+msgstr "Qidiruvga mos şrift topilmadi"
 
 #: kfontchooser.cpp:244
 msgctxt "KFontChooser|@item font"
@@ -1724,9 +1721,6 @@ msgid "Font:"
 msgstr "Şrift:"
 
 #: kfontchooserwidget.ui:82
-#, fuzzy
-#| msgctxt "KPageView|@info:placeholder"
-#| msgid "Search…"
 msgctxt "KFontChooserWidget|"
 msgid "Search…"
 msgstr "Qidiriş…"

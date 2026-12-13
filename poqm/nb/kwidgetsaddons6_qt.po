@@ -1644,8 +1644,6 @@ msgstr ""
 
 #: kfontchooser.cpp:194
 #, fuzzy
-#| msgctxt "KStandardGuiItem|"
-#| msgid "&Find"
 msgctxt "KFontChooser|@action filter font family"
 msgid "Find"
 msgstr "&Finn"
