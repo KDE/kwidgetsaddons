@@ -9,13 +9,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2009.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2025-08-29 11:58+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:34+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -58,19 +59,14 @@ msgid "%1 [%2]"
 msgstr "%1 [%2]"
 
 #: kabstractcoloredit.cpp:70
-#, fuzzy
-#| msgctxt "palette name"
-#| msgid "Forty Colors"
 msgctxt "KAbstractColorEdit|@action:inmenu"
 msgid "Copy Color"
-msgstr "Četrdesmit krāsas"
+msgstr "Kopēt krāsu"
 
 #: kabstractcoloredit.cpp:81
-#, fuzzy
-#| msgid "Named Colors"
 msgctxt "KAbstractColorEdit|@action:inmenu"
 msgid "Paste Color"
-msgstr "Nosauktās krāsas"
+msgstr "Ielīmēt krāsu"
 
 #: kactionselector.cpp:98
 msgctxt "KActionSelector|@label:listbox"
@@ -1646,8 +1642,6 @@ msgid "Requested Font"
 msgstr "Prasītais fonts"
 
 #: kfontchooser.cpp:194
-#, fuzzy
-#| msgid "Find"
 msgctxt "KFontChooser|@action filter font family"
 msgid "Find"
 msgstr "Meklēt"
@@ -1655,12 +1649,12 @@ msgstr "Meklēt"
 #: kfontchooser.cpp:217
 msgctxt "KFontChooser|"
 msgid "No font matching the search"
-msgstr ""
+msgstr "Neviens fonts neatbilst meklētajam"
 
 #: kfontchooser.cpp:244
 msgctxt "KFontChooser|@item font"
 msgid "Normal"
-msgstr "Normāls"
+msgstr "Parasts"
 
 #: kfontchooser.cpp:245 kfontchooser.cpp:505
 msgctxt "KFontChooser|@item font"
@@ -1733,9 +1727,6 @@ msgid "Font:"
 msgstr "Fonts:"
 
 #: kfontchooserwidget.ui:82
-#, fuzzy
-#| msgctxt "KPageView|@info:placeholder"
-#| msgid "Search…"
 msgctxt "KFontChooserWidget|"
 msgid "Search…"
 msgstr "Meklēt…"
@@ -1820,6 +1811,8 @@ msgid ""
 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod "
 "tempor incididunt ut labore et dolore magna alia"
 msgstr ""
+"Šis teksts netiek rādīts. Tas ir tikai paraugs, kas palīdz noteikt, cik garš "
+"teksts vēl ietilpst vienā rindā."
 
 #: kmessagebox.cpp:252
 msgctxt ""
@@ -1827,7 +1820,7 @@ msgctxt ""
 "arbitrary text that is just short enough that it should never be wrapped. In "
 "a latin charset, suggested length is around 70 chars."
 msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmi"
-msgstr ""
+msgstr "Šis teksts netiek rādīts, tas ir tikai paraugs vienas rindas garumam."
 
 #: kmessagebox.cpp:319
 msgctxt "KMessageBox|"
@@ -2228,7 +2221,7 @@ msgstr "Li&etot"
 #: kstandardguiitem.cpp:193
 msgctxt "KStandardGuiItem|"
 msgid "Apply changes"
-msgstr "Pielietot izmaiņas"
+msgstr "Lietot izmaiņas"
 
 #: kstandardguiitem.cpp:194
 msgctxt "KStandardGuiItem|"
