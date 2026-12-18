@@ -126,7 +126,7 @@ public:
     /*!
      * Returns the used KDatePicker object.
      */
-    Q_REQUIRED_RESULT KDatePicker *datePicker() const;
+    [[nodiscard]] KDatePicker *datePicker() const;
 
 public Q_SLOTS:
     /*!

@@ -61,7 +61,7 @@ public:
      *
      * \note This is not necessarily the same position as in the widget that grabGesture() uses.
      */
-    Q_REQUIRED_RESULT QPointF pos() const;
+    [[nodiscard]] QPointF pos() const;
 
     /*!
      * Sets the position, relative to the widget.
@@ -73,7 +73,7 @@ public:
     /*!
      * Returns the start screen position of the gesture.
      */
-    Q_REQUIRED_RESULT QPointF screenPos() const;
+    [[nodiscard]] QPointF screenPos() const;
 
     /*!
      * Sets the screen position.
@@ -85,7 +85,7 @@ public:
     /*!
      * Return the start scene position of the gesture.
      */
-    Q_REQUIRED_RESULT QPointF scenePos() const;
+    [[nodiscard]] QPointF scenePos() const;
 
     /*!
      * Sets the scene position.
@@ -97,7 +97,7 @@ public:
     /*!
      * Returns the angle of the swipe gesture.
      */
-    Q_REQUIRED_RESULT qreal swipeAngle() const;
+    [[nodiscard]] qreal swipeAngle() const;
 
     /*!
      * Sets the angle of the swipe gesture
@@ -159,7 +159,7 @@ public:
     /*!
      * Returns the maximum duration for the swipe gesture, in milliseconds.
      */
-    Q_REQUIRED_RESULT int maxSwipeTime() const;
+    [[nodiscard]] int maxSwipeTime() const;
 
     /*!
      * Set the maximum duration of the swipe gesture. If \a i is negative, it will be set to null.
@@ -171,7 +171,7 @@ public:
     /*!
      * Returns the minimum distance for the swipe gesture.
      */
-    Q_REQUIRED_RESULT int minSswipeDistance() const;
+    [[nodiscard]] int minSswipeDistance() const;
 
     /*!
      * Set the minimum distance of the swipe gesture. If \a i is negative, it will be set to null.

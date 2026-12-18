@@ -57,7 +57,7 @@ public:
      *
      * Note: This is not necessarily the same position as in the widget that grabGesture() uses.
      */
-    Q_REQUIRED_RESULT QPointF pos() const;
+    [[nodiscard]] QPointF pos() const;
 
     /*!
      * Sets the position, relative to the widget.
@@ -71,7 +71,7 @@ public:
      *
      * \a screenPos The screen position.
      */
-    Q_REQUIRED_RESULT QPointF screenPos() const;
+    [[nodiscard]] QPointF screenPos() const;
 
     /*!
      * Return the start scene position of the gesture.
@@ -81,7 +81,7 @@ public:
     /*!
      * Return the start scene position of the gesture.
      */
-    Q_REQUIRED_RESULT QPointF scenePos() const;
+    [[nodiscard]] QPointF scenePos() const;
 
     /*!
      * Sets the scene position.
@@ -140,7 +140,7 @@ public:
     /*!
      * Returns the maximum wiggle room for a touch point.
      */
-    Q_REQUIRED_RESULT int tapRadius() const;
+    [[nodiscard]] int tapRadius() const;
 
     /*!
      * Set the maximum wiggle room for a touch point. If \a i is negative, it will be set to null.
