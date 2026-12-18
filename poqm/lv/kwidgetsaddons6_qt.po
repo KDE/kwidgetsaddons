@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2026-12-13 10:34+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -531,7 +531,7 @@ msgstr "Grieķu paplašinātais"
 #: kcharselect-translation.cpp:97
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "General Punctuation"
-msgstr "Pamata interpunkcija"
+msgstr "Vispārīgā interpunkcija"
 
 #: kcharselect-translation.cpp:98
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -1221,7 +1221,7 @@ msgstr "Korejiešu izruna: "
 #: kcharselect.cpp:928
 msgctxt "KCharSelect|"
 msgid "General Character Properties"
-msgstr "Rakstzīmes pamata īpašības"
+msgstr "Rakstzīmes vispārīgās īpašības"
 
 #: kcharselect.cpp:929
 msgctxt "KCharSelect|"
@@ -1659,7 +1659,7 @@ msgstr "Parasts"
 #: kfontchooser.cpp:245 kfontchooser.cpp:505
 msgctxt "KFontChooser|@item font"
 msgid "Italic"
-msgstr "Kursīvs"
+msgstr "Slīpraksts"
 
 #: kfontchooser.cpp:246 kfontchooser.cpp:506
 msgctxt "KFontChooser|@item font"
