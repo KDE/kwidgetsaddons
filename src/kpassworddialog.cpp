@@ -17,7 +17,7 @@
 #include <QStyleOption>
 #include <QTimer>
 
-#include <ktitlewidget.h>
+#include "ktitlewidget.h"
 
 #include "ui_kpassworddialog.h"
 

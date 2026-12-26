@@ -11,9 +11,9 @@
 #ifndef KPAGEDIALOG_H
 #define KPAGEDIALOG_H
 
+#include "kpagewidget.h"
 #include <QDialog>
 #include <QDialogButtonBox>
-#include <kpagewidget.h>
 #include <memory>
 
 class KPageDialogPrivate;

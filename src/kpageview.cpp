@@ -15,7 +15,7 @@
 #include "kpagemodel.h"
 #include "kpagewidgetmodel.h"
 
-#include <ktitlewidget.h>
+#include "ktitlewidget.h"
 
 #include <KLineEditEventHandler>
 #include <QAbstractButton>

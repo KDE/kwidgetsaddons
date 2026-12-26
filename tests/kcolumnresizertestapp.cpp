@@ -5,12 +5,12 @@
     SPDX-License-Identifier: LGPL-2.1-or-later
 */
 
-#include <kcolumnresizertestapp.h>
+#include "kcolumnresizertestapp.h"
 
 #include <QApplication>
 #include <kcolumnresizer.h>
 
-#include <ui_kcolumnresizertestapp.h>
+#include "ui_kcolumnresizertestapp.h"
 
 Window::Window()
 {

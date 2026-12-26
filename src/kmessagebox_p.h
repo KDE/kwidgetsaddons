@@ -7,8 +7,8 @@
 #ifndef KMESSAGEBOX_P_H
 #define KMESSAGEBOX_P_H
 
-#include <kmessageboxdontaskagaininterface.h>
-#include <kmessageboxnotifyinterface.h>
+#include "kmessageboxdontaskagaininterface.h"
+#include "kmessageboxnotifyinterface.h"
 
 namespace KMessageBox
 {

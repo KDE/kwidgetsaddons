@@ -27,7 +27,7 @@
 // NOTE waiting for the notification framework plan
 #include <knotification.h>
 #endif
-#include <ksqueezedtextlabel.h>
+#include "ksqueezedtextlabel.h"
 
 #include <KCollapsibleGroupBox>
 

@@ -8,7 +8,7 @@
 #ifndef KASSISTANTDIALOG_H
 #define KASSISTANTDIALOG_H
 
-#include <kpagedialog.h>
+#include "kpagedialog.h"
 
 #include <kwidgetsaddons_export.h>
 

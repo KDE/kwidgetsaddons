@@ -15,7 +15,7 @@
 #include <QString>
 #include <QStyleOption>
 
-#include <ktitlewidget.h>
+#include "ktitlewidget.h"
 
 #include "ui_knewpassworddialog.h"
 

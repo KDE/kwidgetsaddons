@@ -14,8 +14,8 @@
 #include <QMessageBox>
 #include <QStringList>
 
-#include <kguiitem.h>
-#include <kstandardguiitem.h>
+#include "kguiitem.h"
+#include "kstandardguiitem.h"
 
 #include <kwidgetsaddons_export.h>
 

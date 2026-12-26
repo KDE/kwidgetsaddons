@@ -16,7 +16,7 @@
 #ifndef KFONTACTION_H
 #define KFONTACTION_H
 
-#include <kselectaction.h>
+#include "kselectaction.h"
 
 class KFontActionPrivate;
 

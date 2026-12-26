@@ -16,7 +16,7 @@
 #ifndef KFONTSIZEACTION_H
 #define KFONTSIZEACTION_H
 
-#include <kselectaction.h>
+#include "kselectaction.h"
 
 class KFontSizeActionPrivate;
 

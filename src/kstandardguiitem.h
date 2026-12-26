@@ -14,7 +14,7 @@
 #include <QPair>
 #endif
 
-#include <kguiitem.h>
+#include "kguiitem.h"
 
 #include <utility>
 

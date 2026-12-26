@@ -14,7 +14,7 @@
 
 #include "common_helpers_p.h"
 #include "kdatetable_p.h"
-#include <kpopupframe.h>
+#include "kpopupframe.h"
 
 #include <QApplication>
 #include <QComboBox>

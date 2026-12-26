@@ -14,7 +14,7 @@
 #include <QScreen>
 #include <QVBoxLayout>
 
-#include <kpixmapregionselectorwidget.h>
+#include "kpixmapregionselectorwidget.h"
 
 class KPixmapRegionSelectorDialogPrivate
 {

@@ -6,9 +6,9 @@
 
 #ifndef K_MULTI_TAB_BAR_P_H
 #define K_MULTI_TAB_BAR_P_H
+#include "kmultitabbar.h"
 #include <QScrollArea>
 #include <QVBoxLayout>
-#include <kmultitabbar.h>
 
 class KMultiTabBarInternal : public QFrame
 {

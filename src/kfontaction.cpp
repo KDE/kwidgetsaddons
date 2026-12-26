@@ -21,7 +21,7 @@
 
 #include <QFontComboBox>
 
-#include <kfontchooser.h>
+#include "kfontchooser.h"
 
 class KFontActionPrivate : public KSelectActionPrivate
 {

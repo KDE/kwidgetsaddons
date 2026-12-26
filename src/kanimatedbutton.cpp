@@ -7,7 +7,7 @@
     SPDX-License-Identifier: LGPL-2.0-only
 */
 
-#include <kanimatedbutton.h>
+#include "kanimatedbutton.h"
 
 #include <QImageReader>
 #include <QMovie>

@@ -16,7 +16,7 @@
 #ifndef KTOGGLEFULLSCREENACTION_H
 #define KTOGGLEFULLSCREENACTION_H
 
-#include <ktoggleaction.h>
+#include "ktoggleaction.h"
 
 class QWidget;
 

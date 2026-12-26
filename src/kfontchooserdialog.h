@@ -11,7 +11,7 @@
 #include <QDialog>
 #include <QStringList>
 
-#include <kfontchooser.h>
+#include "kfontchooser.h"
 
 #include <memory>
 

@@ -5,7 +5,7 @@
     SPDX-License-Identifier: LGPL-2.1-or-later
 */
 
-#include <kcolumnresizertest.h>
+#include "kcolumnresizertest.h"
 
 #include <KColumnResizer>
 

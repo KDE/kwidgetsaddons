@@ -8,7 +8,7 @@
 #ifndef KPAGEWIDGET_H
 #define KPAGEWIDGET_H
 
-#include <kpagewidgetmodel.h>
+#include "kpagewidgetmodel.h"
 
 #include "kpageview.h"
 

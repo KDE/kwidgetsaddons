@@ -11,6 +11,7 @@
 
 #include "kpageview.h"
 
+#include "ktitlewidget.h"
 #include <QAbstractItemDelegate>
 #include <QAbstractProxyModel>
 #include <QGridLayout>
@@ -21,7 +22,6 @@
 #include <QTimer>
 #include <QToolBar>
 #include <QTreeView>
-#include <ktitlewidget.h>
 
 class KPageStackedWidget : public QStackedWidget
 {
