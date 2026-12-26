@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -24,8 +24,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 "X-Launchpad-Export-Date: 2007-11-22 17:44+0000\n"
-"X-Generator: Lokalize 25.08.0\n"
 "X-Qt-Contexts: true\n"
 
 #. Generic sans serif font presented in font choosers. When selected, the system will choose a real font, mandated by distro settings.
@@ -71,12 +71,12 @@ msgstr "Ielīmēt krāsu"
 #: kactionselector.cpp:98
 msgctxt "KActionSelector|@label:listbox"
 msgid "&Available:"
-msgstr "&Pieejams:"
+msgstr "&Pieejamie:"
 
 #: kactionselector.cpp:115
 msgctxt "KActionSelector|@label:listbox"
 msgid "&Selected:"
-msgstr "&Atlasīts:"
+msgstr "&Atlasītie:"
 
 #: kassistantdialog.cpp:100
 msgctxt "KAssistantDialog|@action:button go back"
@@ -91,7 +91,7 @@ msgstr "Iet vienu soli atpakaļ"
 #: kassistantdialog.cpp:107
 msgctxt "KAssistantDialog|@action:button Opposite to Back"
 msgid "Next"
-msgstr "Nākamais"
+msgstr "Tālāk"
 
 #: kassistantdialog.cpp:113
 msgctxt "KAssistantDialog|@action:button"
@@ -146,7 +146,7 @@ msgstr "Amerikas raksti"
 #: kcharselect-translation.cpp:20
 msgctxt "KCharSelectData|KCharSelect section name"
 msgid "Symbols"
-msgstr "Rakstzīmes"
+msgstr "Simboli"
 
 #: kcharselect-translation.cpp:21
 msgctxt "KCharSelectData|KCharSelect section name"
@@ -161,7 +161,7 @@ msgstr "Fonētiskie simboli"
 #: kcharselect-translation.cpp:23 kcharselectdata.cpp:744
 msgctxt "KCharSelectData|KCharSelect section name"
 msgid "Combining Diacritics"
-msgstr "Diakritisko zīmju kombinēšana"
+msgstr "Kombinējamās diakritiskās zīmes"
 
 #: kcharselect-translation.cpp:24
 msgctxt "KCharSelectData|KCharSelect section name"
@@ -176,7 +176,7 @@ msgstr "Latīņu pamata"
 #: kcharselect-translation.cpp:26
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Latin-1 Supplement"
-msgstr "Latīņu-1 pielikums"
+msgstr "Latin-1 papildinājums"
 
 #: kcharselect-translation.cpp:27
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -196,12 +196,12 @@ msgstr "IPA paplašinājumi"
 #: kcharselect-translation.cpp:30
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Spacing Modifier Letters"
-msgstr "Modificējošo zīmju izlīdzināšana"
+msgstr "Atstatumu modifikatoru burti"
 
 #: kcharselect-translation.cpp:31
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Combining Diacritical Marks"
-msgstr "Diakritisko zīmju kombinēšana"
+msgstr "Kombinējamās diakritiskās zīmes"
 
 #: kcharselect-translation.cpp:32
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -216,7 +216,7 @@ msgstr "Kirilica"
 #: kcharselect-translation.cpp:34
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Cyrillic Supplement"
-msgstr "Kirilicas pielikums"
+msgstr "Kirilicas papildinājums"
 
 #: kcharselect-translation.cpp:35
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -456,7 +456,7 @@ msgstr "Taitams"
 #: kcharselect-translation.cpp:82
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Combining Diacritical Marks Extended"
-msgstr "Diakritisko zīmju kombinēšana, paplašināta"
+msgstr "Kombinējamās diakritiskās zīmes, paplašinātās"
 
 #: kcharselect-translation.cpp:83
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -516,7 +516,7 @@ msgstr "Fonētiskie paplašinājumi, papildinājums"
 #: kcharselect-translation.cpp:94
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Combining Diacritical Marks Supplement"
-msgstr "Diakritisko zīmju kombinēšanas, papildinājums"
+msgstr "Kombinējamās diakritiskās zīmes, papildinājums"
 
 #: kcharselect-translation.cpp:95
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -546,7 +546,7 @@ msgstr "Valūtas simboli"
 #: kcharselect-translation.cpp:100
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Combining Diacritical Marks for Symbols"
-msgstr "Diakritisko zīmju kombinēšana simboliem"
+msgstr "Kombinējamās diakritiskās zīmes simboliem"
 
 #: kcharselect-translation.cpp:101
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -591,7 +591,7 @@ msgstr "Apvilktie burti un cipari"
 #: kcharselect-translation.cpp:109
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Box Drawing"
-msgstr "Kvadrāta rakstzīmes"
+msgstr "Rāmju zīmēšanas simboli"
 
 #: kcharselect-translation.cpp:110
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -761,12 +761,12 @@ msgstr "CJK savietojamība"
 #: kcharselect-translation.cpp:143
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "CJK Unified Ideographs Extension A"
-msgstr "CJK vienoto ideogrammu paplašinājumi A"
+msgstr "CJK vienoto ideogrammu paplašinājums A"
 
 #: kcharselect-translation.cpp:144
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Yijing Hexagram Symbols"
-msgstr "Jidzjin sešstūra simboli"
+msgstr "Jidzjin heksagrammu simboli"
 
 #: kcharselect-translation.cpp:145
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -806,7 +806,7 @@ msgstr "Bamumas raksts"
 #: kcharselect-translation.cpp:152
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Modifier Tone Letters"
-msgstr "Modifikācijas toņu rakstzīmes"
+msgstr "Toņu modifikatoru burti"
 
 #: kcharselect-translation.cpp:153
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -886,7 +886,7 @@ msgstr "Meitei raksta paplašinājumi"
 #: kcharselect-translation.cpp:168
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Ethiopic Extended-A"
-msgstr "Etiopiešu rakst, paplašinātais-A"
+msgstr "Etiopiešu raksts, paplašinātais-A"
 
 #: kcharselect-translation.cpp:169
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -916,7 +916,7 @@ msgstr "Hangila čamo paplašinātais-B"
 #: kcharselect-translation.cpp:174
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "High Surrogates"
-msgstr "Augsti aizstājēji"
+msgstr "Augstie aizstājēji"
 
 #: kcharselect-translation.cpp:175
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -931,7 +931,7 @@ msgstr "Zemie aizstājēji"
 #: kcharselect-translation.cpp:177
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Private Use Area"
-msgstr "Privāts lietojuma lauks"
+msgstr "Privātās lietošanas apgabals"
 
 #: kcharselect-translation.cpp:178
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -946,7 +946,7 @@ msgstr "Alfabētiskās prezentācijas formas"
 #: kcharselect-translation.cpp:180
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Arabic Presentation Forms-A"
-msgstr "Alfabētiskās prezentācijas formas-A"
+msgstr "Arābu burtu attēlošanas formas-A"
 
 #: kcharselect-translation.cpp:181
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -961,7 +961,7 @@ msgstr "Vertikālās formas"
 #: kcharselect-translation.cpp:183
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Combining Half Marks"
-msgstr "Puszīmju kombinēšana"
+msgstr "Kombinējamās puszīmes"
 
 #: kcharselect-translation.cpp:184
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -1006,12 +1006,12 @@ msgstr "Spēļu kārtis"
 #: kcharselect-translation.cpp:192
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Enclosed Alphanumeric Supplement"
-msgstr "Apvilktie burtu un ciparu papildinājumi"
+msgstr "Apvilktu burtu un ciparu papildinājums"
 
 #: kcharselect-translation.cpp:193
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Enclosed Ideographic Supplement"
-msgstr "Apvilktie ideogrāfiskie papildinājumi"
+msgstr "Apvilktu ideogrammu papildinājums"
 
 #: kcharselect-translation.cpp:194
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -1061,7 +1061,7 @@ msgstr "Šaha simboli"
 #: kcharselect-translation.cpp:203
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Symbols and Pictographs Extended-A"
-msgstr "Simboli un piktogrammas, paplašināts-A"
+msgstr "Simboli un piktogrammas, paplašinātie-A"
 
 #: kcharselect-translation.cpp:204
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -1076,7 +1076,7 @@ msgstr "Ievadiet meklēšanas tekstu vai rakstzīmi…"
 #: kcharselect.cpp:396
 msgctxt "KCharSelect|@info:tooltip"
 msgid "Enter a search term or character here"
-msgstr "Ievadiet meklēšanas tekstu vai rakstzīmi"
+msgstr "Ievadiet šeit meklēšanas tekstu vai rakstzīmi"
 
 #: kcharselect.cpp:403
 msgctxt "KCharSelect|@action"
@@ -1086,7 +1086,7 @@ msgstr "&Meklēt…"
 #: kcharselect.cpp:427
 msgctxt "KCharSelect|@action:button Goes to previous character"
 msgid "Previous in History"
-msgstr "Iepriekš izmantotās"
+msgstr "Iepriekšējā vēsturē"
 
 #: kcharselect.cpp:429
 msgctxt "KCharSelect|@info:tooltip"
@@ -1101,7 +1101,7 @@ msgstr "Nākamā vēsturē"
 #: kcharselect.cpp:436
 msgctxt "KCharSelect|info:tooltip"
 msgid "Go to next character in history"
-msgstr "Nākamā rakstzīme vēsturē"
+msgstr "Iet uz nākamo rakstzīmi vēsturē"
 
 #: kcharselect.cpp:441
 msgctxt "KCharSelect|@action go back"
@@ -1126,12 +1126,12 @@ msgstr "Izvēlieties rādāmo bloku"
 #: kcharselect.cpp:490
 msgctxt "KCharSelect|@info:tooltip"
 msgid "Set font"
-msgstr "Norādiet fontu"
+msgstr "Iestatīt fontu"
 
 #: kcharselect.cpp:497
 msgctxt "KCharSelect|@info:tooltip"
 msgid "Set font size"
-msgstr "Norādiet fonta izmēru"
+msgstr "Iestatīt fonta izmēru"
 
 #: kcharselect.cpp:799
 msgctxt "KCharSelect|"
@@ -1211,7 +1211,7 @@ msgstr "Japāņu Kun izruna: "
 #: kcharselect.cpp:915
 msgctxt "KCharSelect|"
 msgid "Tang Pronunciation: "
-msgstr "Tangutu izruna: "
+msgstr "Tanu laikmeta izruna: "
 
 #: kcharselect.cpp:922
 msgctxt "KCharSelect|"
@@ -1251,12 +1251,12 @@ msgstr "UTF-16: "
 #: kcharselect.cpp:946
 msgctxt "KCharSelect|"
 msgid "C octal escaped UTF-8: "
-msgstr "C oktālais atsoļa UTF-8: "
+msgstr "C oktālās atsoļa secības UTF-8: "
 
 #: kcharselect.cpp:950
 msgctxt "KCharSelect|"
 msgid "XML decimal entity:"
-msgstr "XML decimālais ieraksts:"
+msgstr "XML decimālā entītija:"
 
 #: kcharselect.cpp:1102
 msgctxt "KCharSelectItemModel|"
@@ -1266,7 +1266,7 @@ msgstr "Unikoda koda punkts:"
 #: kcharselect.cpp:1102
 msgctxt "KCharSelectItemModel|Character"
 msgid "In decimal"
-msgstr "Decimāli:"
+msgstr "Decimāli"
 
 #: kcharselectdata.cpp:278
 msgctxt "KCharSelectData|KCharSelect section name"
@@ -1316,7 +1316,7 @@ msgstr "Nedrukājama"
 #: kcharselectdata.cpp:786
 msgctxt "KCharSelectData|"
 msgid "Other, Control"
-msgstr "Cita, kontroles"
+msgstr "Cita, vadības"
 
 #: kcharselectdata.cpp:788
 msgctxt "KCharSelectData|"
@@ -1356,7 +1356,7 @@ msgstr "Burts, cits"
 #: kcharselectdata.cpp:802
 msgctxt "KCharSelectData|"
 msgid "Letter, Titlecase"
-msgstr "Burts, virsraksta"
+msgstr "Burts, virsrakstu reģistrs"
 
 #: kcharselectdata.cpp:804
 msgctxt "KCharSelectData|"
@@ -1366,7 +1366,7 @@ msgstr "Burts, lielie burti"
 #: kcharselectdata.cpp:806
 msgctxt "KCharSelectData|"
 msgid "Mark, Spacing Combining"
-msgstr "Zīme, atstarpju kombinēšana"
+msgstr "Zīme, kombinējamā ar atstatumu"
 
 #: kcharselectdata.cpp:808
 msgctxt "KCharSelectData|"
@@ -1376,7 +1376,7 @@ msgstr "Zīme, apvilkta"
 #: kcharselectdata.cpp:810
 msgctxt "KCharSelectData|"
 msgid "Mark, Non-Spacing"
-msgstr "Zīme, bez atstarpēm"
+msgstr "Zīme, bez atstatuma"
 
 #: kcharselectdata.cpp:812
 msgctxt "KCharSelectData|"
@@ -1386,12 +1386,12 @@ msgstr "Skaitlis, decimālcipars"
 #: kcharselectdata.cpp:814
 msgctxt "KCharSelectData|"
 msgid "Number, Letter"
-msgstr "Cipars, burts"
+msgstr "Skaitlis, burts"
 
 #: kcharselectdata.cpp:816
 msgctxt "KCharSelectData|"
 msgid "Number, Other"
-msgstr "Cipars, cits"
+msgstr "Skaitlis, cits"
 
 #: kcharselectdata.cpp:818
 msgctxt "KCharSelectData|"
@@ -1406,7 +1406,7 @@ msgstr "Pieturzīme, domuzīme"
 #: kcharselectdata.cpp:822
 msgctxt "KCharSelectData|"
 msgid "Punctuation, Close"
-msgstr "Pieturzīme, aizveroša"
+msgstr "Pieturzīme, aizverošā"
 
 #: kcharselectdata.cpp:824
 msgctxt "KCharSelectData|"
@@ -1421,7 +1421,7 @@ msgstr "Pieturzīme, atverošās pēdiņas"
 #: kcharselectdata.cpp:828
 msgctxt "KCharSelectData|"
 msgid "Punctuation, Other"
-msgstr "Pieturzīme, Cita"
+msgstr "Pieturzīme, cita"
 
 #: kcharselectdata.cpp:830
 msgctxt "KCharSelectData|"
@@ -1431,7 +1431,7 @@ msgstr "Pieturzīme, atverošā"
 #: kcharselectdata.cpp:832
 msgctxt "KCharSelectData|"
 msgid "Symbol, Currency"
-msgstr "Simbols, valūta"
+msgstr "Simbols, valūtas"
 
 #: kcharselectdata.cpp:834
 msgctxt "KCharSelectData|"
@@ -1451,7 +1451,7 @@ msgstr "Simbols, cits"
 #: kcharselectdata.cpp:840
 msgctxt "KCharSelectData|"
 msgid "Separator, Line"
-msgstr "Atdalītājs, līnija"
+msgstr "Atdalītājs, rinda"
 
 #: kcharselectdata.cpp:842
 msgctxt "KCharSelectData|"
@@ -1534,12 +1534,12 @@ msgstr "Izvēlieties mēnesi"
 #: kdatepicker.cpp:312
 msgctxt "KDatePicker|@info:tooltip"
 msgid "Select a year"
-msgstr "Izvēlēties gadu"
+msgstr "Izvēlieties gadu"
 
 #: kdatepicker.cpp:313
 msgctxt "KDatePicker|@info:tooltip"
 msgid "Select the current day"
-msgstr "Izvēlēties šodienu"
+msgstr "Izvēlieties šodienu"
 
 #: kdatepicker.cpp:648
 msgctxt "KDatePicker|@action:button"
@@ -1579,17 +1579,17 @@ msgstr "Vakar"
 #: kdatepickerpopup.cpp:102
 msgctxt "KDatePickerPopup|@option last week"
 msgid "Last Week"
-msgstr "Pagājušajā nedēļā"
+msgstr "Pagājušā nedēļa"
 
 #: kdatepickerpopup.cpp:103
 msgctxt "KDatePickerPopup|@option last month"
 msgid "Last Month"
-msgstr "Pagājušajā mēnesī"
+msgstr "Pagājušais mēnesis"
 
 #: kdatepickerpopup.cpp:104
 msgctxt "KDatePickerPopup|@option last year"
 msgid "Last Year"
-msgstr "Pagājušajā gadā"
+msgstr "Pagājušais gads"
 
 #: kdatepickerpopup.cpp:123
 msgctxt "KDatePickerPopup|@option do not specify a date"
@@ -1609,12 +1609,12 @@ msgstr "Peldošs"
 #: kdatetimeedit.cpp:210
 msgctxt "KDateTimeEdit|@info"
 msgid "The entered date and time is before the minimum allowed date and time."
-msgstr "Ievadītais datums un laiks ir pirms atļautā datuma un laika."
+msgstr "Ievadītais datums un laiks ir pirms minimālā atļautā datuma un laika."
 
 #: kdatetimeedit.cpp:220
 msgctxt "KDateTimeEdit|@info"
 msgid "The entered date and time is after the maximum allowed date and time."
-msgstr "Ievadītais datums un laiks ir pirms atļautā datuma un laika."
+msgstr "Ievadītais datums un laiks ir pēc maksimālā atļautā datuma un laika."
 
 #: keditlistwidget.cpp:281
 msgctxt "KEditListWidget|@action:button"
@@ -1664,7 +1664,7 @@ msgstr "Slīpraksts"
 #: kfontchooser.cpp:246 kfontchooser.cpp:506
 msgctxt "KFontChooser|@item font"
 msgid "Oblique"
-msgstr "Slīpraksts"
+msgstr "Slīps"
 
 #: kfontchooser.cpp:247
 msgctxt "KFontChooser|@item font"
@@ -1674,7 +1674,7 @@ msgstr "Treknraksts"
 #: kfontchooser.cpp:248
 msgctxt "KFontChooser|@item font"
 msgid "Bold Condensed Oblique"
-msgstr "Saspiests trekns slīpraksts"
+msgstr "Trekns, saspiests, slīps"
 
 #: kfontchooser.cpp:302
 msgctxt "KFontChooser|"
@@ -1708,8 +1708,8 @@ msgid ""
 "This sample text illustrates the current settings. You may edit it to test "
 "special characters."
 msgstr ""
-"Šis teksta piemērs ilustrē izvēlētos iestatījumus. Varat to rediģēt, lai "
-"pārbaudītu speciālos simbolus."
+"Šis teksta paraugs parāda pašreizējos iestatījumus. To var rediģēt, lai "
+"pārbaudītu īpašās rakstzīmes."
 
 #: kfontchooserwidget.ui:51
 msgctxt "KFontChooserWidget|"
@@ -1772,8 +1772,8 @@ msgid ""
 "This is a preview of the selected font. You can change it by clicking the "
 "\"Choose Font...\" button."
 msgstr ""
-"Šis ir izvēlētā fonta priekšskatījums. Varat to izmainīt, klikšķinot uz "
-"„Izvēlēties fontu...“ pogas."
+"Šis ir izvēlētā fonta priekšskatījums. To var mainīt, noklikšķinot uz pogas "
+"„Izvēlēties fontu...“."
 
 #: kfontrequester.cpp:195
 #, qt-format
@@ -1788,13 +1788,13 @@ msgid ""
 "This is a preview of the \"%1\" font. You can change it by clicking the "
 "\"Choose Font...\" button."
 msgstr ""
-"Šis ir „%1“ fonta priekšskatījums. Varat to mainīt, klikšķinot uz "
-"„Izvēlēties fontu..“ pogas."
+"Šis ir fonta „%1“ priekšskatījums. To var mainīt, noklikšķinot uz pogas "
+"„Izvēlēties fontu...“."
 
 #: kled.cpp:172
 msgctxt "KLed|Accessible name of a Led whose state is on"
 msgid "LED on"
-msgstr "LED ir ieslēgts"
+msgstr "LED ieslēgts"
 
 #: kled.cpp:173
 msgctxt "KLed|Accessible name of a Led whose state is off"
@@ -1930,7 +1930,7 @@ msgstr "&Filtrs:"
 #: kmimetypechooser.cpp:103
 msgctxt "KMimeTypeChooser|@title:column"
 msgid "MIME Type"
-msgstr "MIME tipi"
+msgstr "MIME tips"
 
 #: kmimetypechooser.cpp:106
 msgctxt "KMimeTypeChooser|@title:column"
@@ -1955,14 +1955,14 @@ msgstr "Palaist MIME tipa redaktoru"
 #: kmimetypeeditor.cpp:27
 msgctxt "QObject|"
 msgid "Could not find the \"keditfiletype\" executable in PATH."
-msgstr "PATH mainīgajā nevarēja atrast „keditfiletype“ izpilddatni"
+msgstr "Mainīgajā PATH nevarēja atrast izpilddatni „keditfiletype“."
 
 #: kmimetypeeditor.cpp:37
 msgctxt "QObject|"
 msgid ""
 "Could not start the \"keditfiletype\" executable, please check your "
 "installation."
-msgstr "Nevarēja atrast „keditfiletype“ izpilddatni, pārbaudiet instalāciju."
+msgstr "Nevarēja palaist izpilddatni „keditfiletype“; pārbaudiet instalāciju."
 
 #: knewpassworddialog.cpp:63
 #, qt-format
@@ -2004,7 +2004,7 @@ msgid ""
 "\n"
 "Would you like to use this password anyway?"
 msgstr ""
-"Jūsu ievadījāt vāju paroli. Lai uzlabotu paroles drošumu, varat:\n"
+"Jūs ievadījāt vāju paroli. Lai uzlabotu paroles drošumu, varat:\n"
 " - lietot garāku paroli;\n"
 " - lietot gan lielos, gan mazos burtus;\n"
 " - bez burtiem lietot arī ciparus un citus simbolus.\n"
@@ -2020,10 +2020,10 @@ msgid ""
 "case letters;</li><li>using numbers or symbols, such as #, as well as "
 "letters.</li></ul>"
 msgstr ""
-"Paroles stipruma mērītājs parāda jūsu ievadītās paroles drošumu. Lai padarīt "
-"paroli drošāku, varat: <ul><li>lietot garāku paroli;</li><li>lietot gan "
-"lielos, gan mazos burtus;</li><li>bez burtiem lietot arī ciparus un citus "
-"simbolus, piemēram, #.</li></ul>"
+"Paroles stipruma mērītājs parāda jūsu ievadītās paroles drošumu. Lai "
+"padarītu paroli drošāku, varat:<ul><li>lietot garāku paroli;</li><li>lietot "
+"gan lielos, gan mazos burtus;</li><li>bez burtiem lietot arī ciparus un "
+"citus simbolus, piemēram, #.</li></ul>"
 
 #: knewpasswordwidget.ui:19
 msgctxt "KNewPasswordWidget|@label:textbox"
@@ -2068,7 +2068,7 @@ msgstr "Ierakstiet lietotājvārdu un paroli."
 #: kpassworddialog.ui:73
 msgctxt "KPasswordDialog|@option:radio"
 msgid "No password, use anonymous (or &guest) login"
-msgstr "Nav paroles, lietot anonīmu (jeb &viesa) ierakstīšanos"
+msgstr "Nav paroles, lietot anonīmu (jeb &viesa) pierakstīšanos"
 
 #: kpassworddialog.ui:80
 msgctxt "KPasswordDialog|@option:radio"
@@ -2113,12 +2113,12 @@ msgstr "Paslēpt paroli"
 #: kpixmapregionselectordialog.cpp:56
 msgctxt "KPixmapRegionSelectorDialog|@title:window"
 msgid "Select Region of Image"
-msgstr "Atlasīt attēla reģionu"
+msgstr "Atlasīt attēla apgabalu"
 
 #: kpixmapregionselectordialog.cpp:60
 msgctxt "KPixmapRegionSelectorDialog|@label:chooser"
 msgid "Please click and drag on the image to select the region of interest:"
-msgstr "Nospiediet un iezīmējot interesējošo attēla apgabalu:"
+msgstr "Noklikšķiniet uz attēla un velciet, lai atlasītu vajadzīgo apgabalu:"
 
 #: kpixmapregionselectorwidget.cpp:177
 msgctxt "KPixmapRegionSelectorWidget|@title:menu"
@@ -2180,8 +2180,8 @@ msgctxt "KStandardGuiItem|"
 msgid ""
 "Pressing this button will discard all recent changes made in this dialog."
 msgstr ""
-"Nospiežot šo pogu, visas nesenās izmaiņas, kas veiktas šajā lodziņā, būs "
-"izmestas."
+"Nospiežot šo pogu, visas nesenās izmaiņas, kas veiktas šajā dialoglodziņā, "
+"būs izmestas."
 
 #: kstandardguiitem.cpp:172
 msgctxt "KStandardGuiItem|"
@@ -2230,9 +2230,9 @@ msgid ""
 "program, but the dialog will not be closed.\n"
 "Use this to try different settings."
 msgstr ""
-"Nospiežot <b>Pielietot</b>, iestatījumus nodos programmai, bet lodziņš "
-"paliks atvērts.\n"
-"Tas ļauj izmēģinātu dažādus iestatījumus."
+"Nospiežot <b>Lietot</b>, iestatījumi tiks nodoti lietotnei, bet "
+"dialoglodziņš netiks aizvērts.\n"
+"Tā var izmēģināt dažādus iestatījumus."
 
 #: kstandardguiitem.cpp:203
 msgctxt "KStandardGuiItem|"
@@ -2318,7 +2318,7 @@ msgstr "&Noklusējumi"
 #: kstandardguiitem.cpp:252
 msgctxt "KStandardGuiItem|"
 msgid "Reset all items to their default values"
-msgstr "Atiestatīt visus vienumus uz to noklusētajām vērtībām"
+msgstr "Atiestatīt visus vienumus uz to noklusējuma vērtībām"
 
 #: kstandardguiitem.cpp:258
 msgctxt "KStandardGuiItem|go back"
@@ -2348,7 +2348,7 @@ msgstr "&Drukāt…"
 #: kstandardguiitem.cpp:278
 msgctxt "KStandardGuiItem|"
 msgid "Opens the print dialog to print the current document"
-msgstr "Atver drukāšanas lodziņu, lai drukātu aktīvo dokumentu"
+msgstr "Atver drukāšanas dialoglodziņu, lai drukātu aktīvo dokumentu"
 
 #: kstandardguiitem.cpp:285
 msgctxt "KStandardGuiItem|"
@@ -2388,7 +2388,7 @@ msgstr "&Iziet"
 #: kstandardguiitem.cpp:308
 msgctxt "KStandardGuiItem|"
 msgid "Quit application"
-msgstr "Iziet no programmas"
+msgstr "Iziet no lietotnes"
 
 #: kstandardguiitem.cpp:313
 msgctxt "KStandardGuiItem|"
@@ -2478,66 +2478,52 @@ msgid "Display the window in full screen"
 msgstr "Rādīt logu pilnekrāna režīmā"
 
 #, fuzzy
-#~| msgid "&Find..."
 #~ msgctxt "KCharSelect|@action"
 #~ msgid "&Find..."
 #~ msgstr "&Meklēt..."
 
 #, fuzzy
-#~| msgctxt "Custom color"
-#~| msgid "Custom..."
 #~ msgctxt "KColorCombo|@item:inlistbox Custom color"
 #~ msgid "Custom..."
 #~ msgstr "Pielāgota..."
 
 #, fuzzy
-#~| msgid "&Edit..."
 #~ msgctxt "KMimeTypeChooser|@action:button"
 #~ msgid "&Edit..."
 #~ msgstr "&Labot..."
 
 #, fuzzy
-#~| msgid "Search"
 #~ msgctxt "KPageView|"
 #~ msgid "Search..."
 #~ msgstr "Meklēt"
 
 #, fuzzy
-#~| msgid "Save &As..."
 #~ msgctxt "KStandardGuiItem|"
 #~ msgid "Save &As..."
 #~ msgstr "Saglabāt &kā..."
 
 #, fuzzy
-#~| msgid "&Print..."
 #~ msgctxt "KStandardGuiItem|"
 #~ msgid "&Print..."
 #~ msgstr "&Drukāt..."
 
 #, fuzzy
-#~| msgid "&Open..."
 #~ msgctxt "KStandardGuiItem|"
 #~ msgid "&Open..."
 #~ msgstr "&Atvērt..."
 
 #, fuzzy
-#~| msgid "Confi&gure..."
 #~ msgctxt "KStandardGuiItem|"
 #~ msgid "Confi&gure..."
 #~ msgstr "&Konfigurēt..."
 
 #, fuzzy
-#~| msgid "Font size<br /><i>fixed</i> or <i>relative</i><br />to environment"
 #~ msgctxt "KFontChooser|@info:tooltip"
 #~ msgid "Font size<br /><i>fixed</i> or <i>relative</i><br />to environment"
 #~ msgstr ""
 #~ "Fonta izmērs<br /><i>fiksēts</i> vai <i>relatīvs</i><br /> pret vidi"
 
 #, fuzzy
-#~| msgid ""
-#~| "Here you can switch between fixed font size and font size to be "
-#~| "calculated dynamically and adjusted to changing environment (e.g. widget "
-#~| "dimensions, paper size)."
 #~ msgctxt "KFontChooser|@info:whatsthis"
 #~ msgid ""
 #~ "Here you can switch between fixed font size and font size to be "
@@ -2549,196 +2535,147 @@ msgstr "Rādīt logu pilnekrāna režīmā"
 #~ "izmēri, papīra izmērs)."
 
 #, fuzzy
-#~| msgid "Sorry"
 #~ msgctxt "KMessageBox|"
 #~ msgid "Sorry"
 #~ msgstr "Atvainojiet"
 
 #, fuzzy
-#~| msgid "Sorry"
 #~ msgctxt "KMessageDialog|"
 #~ msgid "Sorry"
 #~ msgstr "Atvainojiet"
 
 #, fuzzy
-#~| msgid "&Yes"
 #~ msgctxt "KStandardGuiItem|"
 #~ msgid "&Yes"
 #~ msgstr "&Jā"
 
 #, fuzzy
-#~| msgid "&No"
 #~ msgctxt "KStandardGuiItem|"
 #~ msgid "&No"
 #~ msgstr "&Nē"
 
 #, fuzzy
-#~| msgid "Exit F&ull Screen Mode"
 #~ msgctxt "KToggleFullScreenAction|@action:inmenu"
 #~ msgid "Exit F&ull Screen Mode"
 #~ msgstr "Iziet no pilnekrāna &režīma"
 
 #, fuzzy
-#~| msgid "Exit Full Screen"
 #~ msgctxt "KToggleFullScreenAction|@action:intoolbar"
 #~ msgid "Exit Full Screen"
 #~ msgstr "Iziet no pilnekrāna režīma"
 
 #, fuzzy
-#~| msgid "Exit F&ull Screen Mode"
 #~ msgctxt "KToggleFullScreenAction|@info:tooltip"
 #~ msgid "Exit full screen mode"
 #~ msgstr "Iziet no pilnekrāna &režīma"
 
 #, fuzzy
-#~| msgctxt "@action:button post-filter"
-#~| msgid "."
 #~ msgctxt "KMessageBox|@action:button post-filter"
 #~ msgid "."
 #~ msgstr "."
 
 #, fuzzy
-#~| msgctxt "@item font"
-#~| msgid "Bold Italic"
 #~ msgctxt "KFontChooser|@item font"
 #~ msgid "Bold Italic"
 #~ msgstr "Trekns slīpraksts"
 
 #, fuzzy
-#~| msgid "Yes"
 #~ msgctxt "KStandardGuiItem|"
 #~ msgid "Yes"
 #~ msgstr "Jā"
 
 #, fuzzy
-#~| msgid "No"
 #~ msgctxt "KStandardGuiItem|"
 #~ msgid "No"
 #~ msgstr "Nē"
 
 #, fuzzy
-#~| msgid "&Back"
 #~ msgctxt "KCharSelect|go back"
 #~ msgid "&Back"
 #~ msgstr "&Atpakaļ"
 
 #, fuzzy
-#~| msgid "Password:"
 #~ msgctxt "KPasswordDialog|"
 #~ msgid "Password:"
 #~ msgstr "Parole:"
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "Here you can choose the font to be used."
 #~ msgctxt "KFontChooser|@info:whatsthis"
 #~ msgid "Here you can choose the font to be used."
 #~ msgstr "Šeit jūs varat izvēlēties izmantojamo fontu."
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "Enable this checkbox to change the font family settings."
 #~ msgctxt "KFontChooser|@info:whatsthis"
 #~ msgid "Enable this checkbox to change the font family settings."
 #~ msgstr ""
 #~ "Ieslēdziet šo izvēles rūtiņu, lai mainītu fontu saimes iestatījumus."
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Change font family?"
 #~ msgctxt "KFontChooser|@info:tooltip"
 #~ msgid "Change font family?"
 #~ msgstr "Mainīt fontu saimi?"
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "Enable this checkbox to change the font style settings."
 #~ msgctxt "KFontChooser|@info:whatsthis"
 #~ msgid "Enable this checkbox to change the font style settings."
 #~ msgstr "Ieslēdziet šo, lai mainītu fonta stila iestatījumus."
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Change font style?"
 #~ msgctxt "KFontChooser|@info:tooltip"
 #~ msgid "Change font style?"
 #~ msgstr "Mainīt fonta stilu?"
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "Enable this checkbox to change the font size settings."
 #~ msgctxt "KFontChooser|@info:whatsthis"
 #~ msgid "Enable this checkbox to change the font size settings."
 #~ msgstr "Ieslēdziet šo, lai mainītu fonta izmēra iestatījumus."
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Change font size?"
 #~ msgctxt "KFontChooser|@info:tooltip"
 #~ msgid "Change font size?"
 #~ msgstr "Mainīt fonta izmēru?"
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "Here you can choose the font family to be used."
 #~ msgctxt "KFontChooser|@info:whatsthis"
 #~ msgid "Here you can choose the font family to be used."
 #~ msgstr "Šeit jūs varat izvēlēties izmantojamo fontu saimi."
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "Here you can choose the font style to be used."
 #~ msgctxt "KFontChooser|@info:whatsthis"
 #~ msgid "Here you can choose the font style to be used."
 #~ msgstr "Šeit jūs varat izvēlēties izmantojamo fonta stilu."
 
 #, fuzzy
-#~| msgid "Here you can choose the font size to be used."
 #~ msgctxt "KFontChooser|"
 #~ msgid "Here you can choose the font size to be used."
 #~ msgstr "Šeit jūs varat izvēlēties izmantojamā fonta izmēru."
 
 #, fuzzy
-#~| msgid "&Details"
 #~ msgctxt "KMessageBox|"
 #~ msgid "&Details"
 #~ msgstr "&Detaļas"
 
 #, fuzzy
-#~| msgid "Click to select a font"
 #~ msgctxt "KFontRequester|"
 #~ msgid "Click to select a font"
 #~ msgstr "Nospiediet, lai izvēlētos fontu"
 
 #, fuzzy
-#~| msgctxt "KCharSelect section name"
-#~| msgid "European Alphabets"
 #~ msgctxt "KCharSelectData|KCharSelect section name"
 #~ msgid "European Alphabets"
 #~ msgstr "Eiropas alfabēti"
 
 #, fuzzy
-#~| msgctxt "KCharSelect section name"
-#~| msgid "Philippine Scripts"
 #~ msgctxt "KCharSelectData|KCharSelect section name"
 #~ msgid "Philippine Scripts"
 #~ msgstr "Filipīnu skripti"
 
 #, fuzzy
-#~| msgctxt "KCharSelect section name"
-#~| msgid "Other Scripts"
 #~ msgctxt "KCharSelectData|KCharSelect section name"
 #~ msgid "Other Scripts"
 #~ msgstr "Citi skripti"
 
 #, fuzzy
-#~| msgid ""
-#~| "The password strength meter gives an indication of the security of the "
-#~| "password you have entered.  To improve the strength of the password, "
-#~| "try:\n"
-#~| " - using a longer password;\n"
-#~| " - using a mixture of upper- and lower-case letters;\n"
-#~| " - using numbers or symbols, such as #, as well as letters."
 #~ msgctxt "KNewPasswordDialog|"
 #~ msgid ""
 #~ "The password strength meter gives an indication of the security of the "
@@ -2755,25 +2692,21 @@ msgstr "Rādīt logu pilnekrāna režīmā"
 #~ " - bez burtiem lietot arī ciparus un citus simbolus, piemēram, #."
 
 #, fuzzy
-#~| msgid "You entered two different passwords. Please try again."
 #~ msgctxt "KNewPasswordDialog|"
 #~ msgid "You entered two different passwords. Please try again."
 #~ msgstr "Jūs ievadījāt divas dažādas paroles. Lūdzu, mēģiniet vēlreiz."
 
 #, fuzzy
-#~| msgid "Password:"
 #~ msgctxt "KNewPasswordDialog|"
 #~ msgid "Password:"
 #~ msgstr "Parole:"
 
 #, fuzzy
-#~| msgid "&Verify:"
 #~ msgctxt "KNewPasswordDialog|"
 #~ msgid "&Verify:"
 #~ msgstr "&Pārbaude:"
 
 #, fuzzy
-#~| msgid "Password strength meter:"
 #~ msgctxt "KNewPasswordDialog|"
 #~ msgid "Password strength meter:"
 #~ msgstr "Paroles stipruma mērītājs:"
