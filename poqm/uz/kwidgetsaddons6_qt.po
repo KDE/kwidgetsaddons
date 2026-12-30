@@ -941,7 +941,7 @@ msgstr "Arab taqdimot şakllari-A"
 #: kcharselect-translation.cpp:181
 msgctxt "KCharSelectData|KCharselect unicode block name"
 msgid "Variation Selectors"
-msgstr "Variant tanlağiçlar"
+msgstr "Variant tanlagiçlar"
 
 #: kcharselect-translation.cpp:182
 msgctxt "KCharSelectData|KCharselect unicode block name"
@@ -1824,7 +1824,7 @@ msgstr "Tafsilotlar"
 #: kmessagebox.cpp:472 kmessagebox.cpp:527
 msgctxt "KMessageBox|"
 msgid "Question"
-msgstr "Breeze Settings - Savol - Breeze sozlamalari"
+msgstr "Savol"
 
 #: kmessagebox.cpp:488 kmessagebox.cpp:544 kmessagebox.cpp:617
 #: kmessagebox.cpp:683 kmessagebox.cpp:767
@@ -1860,7 +1860,7 @@ msgstr "Tafsilotlar"
 #: kmessagedialog.cpp:218
 msgctxt "KMessageDialog|"
 msgid "Question"
-msgstr "Breeze Settings - Savol - Breeze sozlamalari"
+msgstr "Savol"
 
 #: kmessagedialog.cpp:223
 msgctxt "KMessageDialog|"
