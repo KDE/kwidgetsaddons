@@ -48,10 +48,10 @@ QGestureRecognizer::Result KTwoFingerSwipeRecognizer::recognize(QGesture *gestur
     Q_UNUSED(watched)
 
     KTwoFingerSwipe *kTwoFingerSwipe = static_cast<KTwoFingerSwipe *>(gesture);
-    const QTouchEvent *touchEvent = static_cast<const QTouchEvent *>(event);
 
     switch (event->type()) {
     case QEvent::TouchBegin: {
+        const QTouchEvent *touchEvent = static_cast<const QTouchEvent *>(event);
         d->mTouchBeginnTimestamp = touchEvent->timestamp();
         d->mGestureAlreadyFinished = false;
         const QTouchEvent::TouchPoint tp = touchEvent->points().first();
@@ -68,6 +68,8 @@ QGestureRecognizer::Result KTwoFingerSwipeRecognizer::recognize(QGesture *gestur
         if (d->mGestureAlreadyFinished) {
             return Ignore;
         }
+
+        const QTouchEvent *touchEvent = static_cast<const QTouchEvent *>(event);
 
         const qint64 now = touchEvent->timestamp();
         const qint64 elapsedTime = now - d->mTouchBeginnTimestamp;

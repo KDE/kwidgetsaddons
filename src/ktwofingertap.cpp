@@ -47,10 +47,10 @@ QGestureRecognizer::Result KTwoFingerTapRecognizer::recognize(QGesture *gesture,
     Q_UNUSED(watched)
 
     KTwoFingerTap *ktwoFingerTap = static_cast<KTwoFingerTap *>(gesture);
-    const QTouchEvent *touchEvent = static_cast<const QTouchEvent *>(event);
 
     switch (event->type()) {
     case QEvent::TouchBegin: {
+        const QTouchEvent *touchEvent = static_cast<const QTouchEvent *>(event);
         const QTouchEvent::TouchPoint tp = touchEvent->points().first();
         ktwoFingerTap->setHotSpot(tp.globalPressPosition());
         ktwoFingerTap->setPos(tp.pressPosition());
@@ -65,6 +65,8 @@ QGestureRecognizer::Result KTwoFingerTapRecognizer::recognize(QGesture *gesture,
         if (d->mLastState == Qt::GestureCanceled || d->mLastState == Qt::GestureFinished) {
             return Ignore;
         }
+
+        const QTouchEvent *touchEvent = static_cast<const QTouchEvent *>(event);
 
         const int touchPointSize = touchEvent->points().size();
 
